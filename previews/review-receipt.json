@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 180224,
-    "path": "\\\\?\\C:\\github\\eco-intent\\antechinus-agilis\\dist\\antechinus-agilis.10d",
+    "path": "\\/?/<workspace>/eco-intent/antechinus-agilis/dist/antechinus-agilis.10d",
     "sha256": "ff4c79b64a603bc2dc868f5a0da1da4f6d515ee89b3d87650bd27cb576cea714"
   },
   "textures": {

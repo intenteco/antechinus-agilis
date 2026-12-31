@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/antechinus-agilis",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/antechinus-agilis",
   "slug": "antechinus-agilis",
   "title": "Agile Antechinus",
   "source_repo": "eco-intent",
