@@ -19,7 +19,7 @@
       0.04174499958753586,
       -0.02301499992609024
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 8,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11620,
     "vertex_count": 5888,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 180224,
-    "path": "\\/?/<workspace>/eco-intent/antechinus-agilis/dist/antechinus-agilis.10d",
-    "sha256": "ff4c79b64a603bc2dc868f5a0da1da4f6d515ee89b3d87650bd27cb576cea714"
+    "bytes": 1761536,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\antechinus-agilis\\subd\\export\\antechinus-agilis-pbr.10d",
+    "sha256": "03ecb6a5604af9252450073a91fb3e76957bb1aaddc3f0cf37d4e33bd52c30b0"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 128966,
+      "bytes": 4803132,
       "camera_distance_applied": 0.3425447642803192,
       "camera_distance_requested": 0.3425447642803192,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "534a9b9fbf74be63aebee072c83e5b6b69ed2a9ff4e52ea6585fc402fe4a0082",
+      "sha256": "1dfbbfd5c616e18bc8d4b382bdbc1b67c040b35540762dc2ddc7907cf0039e21",
       "width": 2048
     },
     {
-      "bytes": 145999,
+      "bytes": 4783382,
       "camera_distance_applied": 0.3425447642803192,
       "camera_distance_requested": 0.3425447642803192,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "0eaad66c181ff53843b981543f701bfd5bd6bd78640a084f84020ba266b38058",
+      "sha256": "9e2e0ae0b5e88dad76e065b2a7a25d6ae140c904edc058d4cc677246aa8d1af3",
       "width": 2048
     },
     {
-      "bytes": 121139,
+      "bytes": 4755744,
       "camera_distance_applied": 0.3425447642803192,
       "camera_distance_requested": 0.3425447642803192,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "0bf04b5dbc13eac4da082fab787260b4da94be42b3c718bd5ec19c10379a4860",
+      "sha256": "c4c838c57f607d0857c839401771395b02abcb8571b0841b6bd039832047d083",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "antechinus-agilis",
-  "inspected_by_generator": false
+  ]
 }
