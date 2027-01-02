@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1765888,
-    "path": "\\\\?\\C:\\github\\eco-intent\\antechinus-agilis\\dist\\antechinus-agilis-pbr.10d",
+    "path": "antechinus-agilis/dist/antechinus-agilis-pbr.10d",
     "sha256": "2d41f5297a306fac351ced3a631c38184b79c78650e0cd25571c45533c098446"
   },
   "textures": {
     "asset_key": "outputs/antechinus-agilis-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\antechinus-agilis\\dist\\antechinus-agilis.hmc",
+    "hmc_path": "antechinus-agilis/dist/antechinus-agilis.hmc",
     "hmc_sha256": "74946e6606bccd9528a52ad9a5deed0cbc9f93e097657ce516f8333dab8e5b4e",
     "requested": 0,
     "resident": 0
